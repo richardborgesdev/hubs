@@ -61,4 +61,7 @@
 46. artigo da aula
 
 # módulo 5: estratégias de caching
-47.
+47. introdução
+48. consistência e time-to-live (ttl)
+49. políticas de evicção e invalidação de cache
+50.
