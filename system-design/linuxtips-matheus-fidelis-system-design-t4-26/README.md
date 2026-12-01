@@ -64,4 +64,6 @@
 47. introdução
 48. consistência e time-to-live (ttl)
 49. políticas de evicção e invalidação de cache
-50.
+50. cache miss, cache hit e hit rate
+51. cache em memória e cache distribuído
+52.
