@@ -17,7 +17,7 @@
 9. tempo de resposta
 10. artigo
 
-# módulo 2: storage, raid e i/o
+## módulo 2: storage, raid e i/o
 11. storage em arquitetura de sistemas
 12. throughput, bandwidth, iops
 13. direct-attached storage
@@ -32,7 +32,7 @@
 22. raid 10 (raid 0+1)
 23. resumo e comparativos de raid
 
-# módulo 3: teorema cap, acid, base e pacelc
+## módulo 3: teorema cap, acid, base e pacelc
 24. teorema cap
 25. modelo acid - atomicity, consistency, isolation, durability
 26. basic availability, soft-state, eventual consistency
@@ -43,7 +43,7 @@
 31. artigo pacelc
 32. artigo da aula
 
-# módulo 4: databases, modelos de dados e indexação
+## módulo 4: databases, modelos de dados e indexação
 33. o que são banco de dados?
 34. tipos de banco de dados
 35. niveis de consistência
@@ -60,10 +60,22 @@
 45. arquitetura write-intensive e read-intensive
 46. artigo da aula
 
-# módulo 5: estratégias de caching
+## módulo 5: estratégias de caching
 47. introdução
 48. consistência e time-to-live (ttl)
 49. políticas de evicção e invalidação de cache
 50. cache miss, cache hit e hit rate
 51. cache em memória e cache distribuído
-52.
+52. cache asside, write-through, write-behind e cdn's
+53. criando uma cdn simples
+54. artigo da aula
+
+## módulo 6:
+55.
+
+## extra - read the papers
+-
+
+## aulas ao vivo
+- system design t4
+-
