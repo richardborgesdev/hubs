@@ -1,6 +1,8 @@
 # hubs
 A repository to group all my study hubs: one folder per area, one subfolder per course.
 
+📈 [Timeline](./timeline): where my study time went since 2019, quarter by quarter, side by side with my career.
+
 Course code lives here too, inside the course folder (e.g. [`ai/mastra-101-26`](./ai/mastra-101-26)). Older course projects that already have their own repository (e.g. `react-19-academind-*`, `flutter-cod3r-*`) stay there and are linked from the area that owns them; one moves in only if the course is picked up again.
 
 ## Areas
