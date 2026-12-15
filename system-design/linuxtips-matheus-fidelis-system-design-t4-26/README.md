@@ -70,8 +70,10 @@
 53. criando uma cdn simples
 54. artigo da aula
 
-## módulo 6:
-55.
+## módulo 6: microserviços, monolitos e domínios
+55. introdução
+56. monolitos
+57.
 
 ## extra - read the papers
 -
