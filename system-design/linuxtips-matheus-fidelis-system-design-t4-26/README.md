@@ -73,7 +73,10 @@
 ## módulo 6: microserviços, monolitos e domínios
 55. introdução
 56. monolitos
-57.
+57. microserviços
+58. domain-drive design
+59. conceitos e componentes
+60.
 
 ## extra - read the papers
 -
