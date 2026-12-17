@@ -76,7 +76,9 @@
 57. microserviços
 58. domain-drive design
 59. conceitos e componentes
-60.
+60. lei de conway
+61. case de core banking - domínios e entidades
+62.
 
 ## extra - read the papers
 -
