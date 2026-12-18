@@ -78,7 +78,8 @@
 59. conceitos e componentes
 60. lei de conway
 61. case de core banking - domínios e entidades
-62.
+62. case de core banking - segregação de serviços e eventos de domínio
+63. artigo da aula
 
 ## extra - read the papers
 -
