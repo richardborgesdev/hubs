@@ -81,6 +81,15 @@
 62. case de core banking - segregação de serviços e eventos de domínio
 63. artigo da aula
 
+## módulo 7: load balancers e proxies reversos
+64. balanceadores de carga, escalabilidade e healthchecks
+65. load balancers vs proxies reversos
+66. algoritimos de balanceamento: round robin
+67. algoritimos de balanceamento: least request
+68. algoritimos de balanceamento: least connection
+69. algoritimos de balanceamento: least outstanding request (lor)
+70.
+
 ## extra - read the papers
 -
 
