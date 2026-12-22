@@ -88,7 +88,14 @@
 67. algoritimos de balanceamento: least request
 68. algoritimos de balanceamento: least connection
 69. algoritimos de balanceamento: least outstanding request (lor)
-70.
+70. algoritimos de balanceamento: ip hash, manglev e random
+71. modelo osi e load balancing (layer 4 e 7)
+72. tecnologias e implementações de mercado
+73. laboratório de envoy como balanceador e proxy reverso
+74. artigo da aula
+
+## módulo 8: princípios de api gateways
+76.
 
 ## extra - read the papers
 -
