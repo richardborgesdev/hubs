@@ -95,7 +95,8 @@
 74. artigo da aula
 
 ## módulo 8: princípios de api gateways
-76.
+76. introdução aos apis gateways e problemas operacionais
+77.
 
 ## extra - read the papers
 -
