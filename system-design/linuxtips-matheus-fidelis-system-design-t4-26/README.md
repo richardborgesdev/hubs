@@ -96,7 +96,10 @@
 
 ## módulo 8: princípios de api gateways
 76. introdução aos apis gateways e problemas operacionais
-77.
+77. monolitos e microserviços
+78. api gateways vs load balancers
+79. roteamento granular, autenticação e autorização
+80.
 
 ## extra - read the papers
 -
