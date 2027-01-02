@@ -99,7 +99,8 @@
 77. monolitos e microserviços
 78. api gateways vs load balancers
 79. roteamento granular, autenticação e autorização
-80.
+80. rate limiting, throttling e controles de uso (token bucket, leaky bucket)
+81. 
 
 ## extra - read the papers
 -
